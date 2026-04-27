@@ -1,0 +1,188 @@
+# ─── LLM Provider Configuration ─────────────────────────────────────────
+# Supports: OpenAI, Anthropic, Azure, Google, Ollama, vLLM, LMStudio,
+#           Together AI, Groq, Fireworks, or ANY OpenAI-compatible endpoint.
+#
+# Switch providers by changing `active_provider` below.
+# API keys can also be set via environment variables (recommended).
+# ─────────────────────────────────────────────────────────────────────────
+
+active_provider: "euri"          # ← change this to switch providers
+
+# ─── Provider Definitions ───────────────────────────────────────────────
+
+providers:
+
+  # ── OpenAI ──────────────────────────────────────────────────────────
+  openai:
+    type: openai
+    base_url: "https://api.openai.com/v1"
+    api_key_env: "OPENAI_API_KEY"       # reads from env var
+    # api_key: "sk-..."                 # or hardcode (not recommended)
+    chat:
+      model: "gpt-4o-mini"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "text-embedding-3-small"
+      dimensions: 1536                  # optional, for truncated embeddings
+
+  # ── Anthropic ───────────────────────────────────────────────────────
+  anthropic:
+    type: anthropic
+    base_url: "https://api.anthropic.com"
+    api_key_env: "ANTHROPIC_API_KEY"
+    chat:
+      model: "claude-sonnet-4-20250514"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      # Anthropic doesn't have an embeddings API — fall back to another provider
+      fallback_provider: "openai"
+
+  # ── Azure OpenAI ────────────────────────────────────────────────────
+  azure:
+    type: azure
+    base_url_env: "AZURE_OPENAI_ENDPOINT"   # e.g. https://myorg.openai.azure.com
+    api_key_env: "AZURE_OPENAI_API_KEY"
+    api_version: "2024-06-01"
+    chat:
+      deployment: "gpt-4o-mini"             # your Azure deployment name
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      deployment: "text-embedding-3-small"
+
+  # ── Google (Gemini) ─────────────────────────────────────────────────
+  google:
+    type: google
+    api_key_env: "GOOGLE_API_KEY"
+    chat:
+      model: "gemini-2.0-flash"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "text-embedding-004"
+
+  # ── Ollama (local) ──────────────────────────────────────────────────
+  ollama:
+    type: ollama
+    base_url: "http://localhost:11434"
+    # no API key needed for local
+    chat:
+      model: "llama3.1:8b"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "nomic-embed-text"
+
+  # ── vLLM / LMStudio / Any OpenAI-compatible server ─────────────────
+  local_vllm:
+    type: openai_compatible
+    base_url: "http://localhost:8000/v1"    # vLLM default
+    api_key: "EMPTY"                        # vLLM doesn't need a real key
+    chat:
+      model: "meta-llama/Llama-3.1-8B-Instruct"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "BAAI/bge-small-en-v1.5"
+
+  lmstudio:
+    type: openai_compatible
+    base_url: "http://localhost:1234/v1"
+    api_key: "lm-studio"
+    chat:
+      model: "llama-3.1-8b-instruct"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "nomic-embed-text-v1.5"
+
+  # ── Together AI ─────────────────────────────────────────────────────
+  together:
+    type: openai_compatible
+    base_url: "https://api.together.xyz/v1"
+    api_key_env: "TOGETHER_API_KEY"
+    chat:
+      model: "meta-llama/Llama-3.1-70B-Instruct-Turbo"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "togethercomputer/m2-bert-80M-8k-retrieval"
+
+  # ── Groq ────────────────────────────────────────────────────────────
+  groq:
+    type: openai_compatible
+    base_url: "https://api.groq.com/openai/v1"
+    api_key_env: "GROQ_API_KEY"
+    chat:
+      model: "llama-3.1-70b-versatile"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      fallback_provider: "openai"           # Groq doesn't serve embeddings
+
+  # ── Fireworks AI ────────────────────────────────────────────────────
+  fireworks:
+    type: openai_compatible
+    base_url: "https://api.fireworks.ai/inference/v1"
+    api_key_env: "FIREWORKS_API_KEY"
+    chat:
+      model: "accounts/fireworks/models/llama-v3p1-70b-instruct"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "nomic-ai/nomic-embed-text-v1.5"
+
+  # ── DeepSeek ────────────────────────────────────────────────────────
+  deepseek:
+    type: openai_compatible
+    base_url: "https://api.deepseek.com/v1"
+    api_key_env: "DEEPSEEK_API_KEY"
+    chat:
+      model: "deepseek-chat"
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      fallback_provider: "openai"
+
+  # ── Euri AI (by Euron) ──────────────────────────────────────────────
+  # 200+ models via one API key. OpenAI-compatible gateway.
+  # Free tier: 200K tokens/day. Get key at https://euron.one/euri
+  euri:
+    type: openai_compatible
+    base_url_env: "EURI_BASE_URL"
+    api_key_env: "EURI_API_KEY"
+    chat:
+      model: "gpt-4.1-nano"              # free-tier friendly, lowest token cost
+      temperature: 0
+      max_tokens: 1024                   # keep consumption low for free-token usage
+    embeddings:
+      model: "text-embedding-3-small"     # served via Euri gateway
+
+  # ── LiteLLM Proxy (unified gateway) ────────────────────────────────
+  litellm:
+    type: openai_compatible
+    base_url: "http://localhost:4000/v1"    # LiteLLM proxy default
+    api_key_env: "LITELLM_API_KEY"
+    chat:
+      model: "gpt-4o-mini"                 # LiteLLM routes to the right provider
+      temperature: 0
+      max_tokens: 4096
+    embeddings:
+      model: "text-embedding-3-small"
+
+
+# ─── Global Defaults ────────────────────────────────────────────────────
+# Applied when a provider's config doesn't specify these values.
+
+defaults:
+  chat:
+    temperature: 0
+    max_tokens: 1024
+    request_timeout: 60         # seconds
+    max_retries: 3
+  embeddings:
+    dimensions: null            # null = use model default
+    batch_size: 100             # docs per embedding call
+    request_timeout: 30

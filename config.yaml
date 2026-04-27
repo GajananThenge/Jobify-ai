@@ -1,0 +1,85 @@
+# ─── Job Hunter Configuration ───────────────────────────────────────────
+# Edit this file to tune the pipeline without touching code.
+
+candidate:
+  resume_path: "resume.pdf"
+
+  # These override whatever the LLM extracts from your resume
+  overrides:
+    expected_ctc_lpa: 48
+    preferred_locations:
+      - Pune
+    open_to_remote: true
+    deal_breakers:
+      - no relocation
+
+# ─── Matching ───────────────────────────────────────────────────────────
+matching:
+  # Minimum score (0–1) to consider a job worth applying to
+  threshold: 0.60
+
+  # How to blend keyword vs semantic scores
+  keyword_weight: 0.50
+  semantic_weight: 0.50
+
+  # Max applications per pipeline run
+  max_applications: 5
+
+  # Keyword matcher sub-weights (must sum to 1.0)
+  keyword_scoring:
+    skill_weight: 0.35
+    domain_weight: 0.20
+    location_weight: 0.20
+    seniority_weight: 0.15
+    ctc_weight: 0.10
+
+# ─── Scout Agent ────────────────────────────────────────────────────────
+scout:
+  sources:
+    - name: linkedin
+      enabled: true
+    - name: naukri
+      enabled: true
+    - name: cutshort
+      enabled: false
+    - name: wellfound
+      enabled: false
+
+  # Search queries generated from your profile (auto-populated at runtime)
+  # You can also add manual queries here:
+  manual_queries:
+    - "senior data scientist LLM banking Pune"
+    - "agentic AI risk analytics Pune"
+    - "RAG engineer fintech Pune"
+    - "GenAI data scientist remote India"
+
+  # How often to run (cron expression for scheduler)
+  schedule: "0 9 * * *"  # daily at 9 AM
+
+# ─── Apply Agent ────────────────────────────────────────────────────────
+apply:
+  # true = auto-submit; false = prepare & wait for approval
+  auto_submit: false
+
+  # Platforms where auto-apply is enabled (when auto_submit: true)
+  auto_apply_platforms:
+    - cutshort    # less restrictive about automation
+  
+  # Platforms where we only prepare the application
+  manual_review_platforms:
+    - linkedin
+    - naukri
+
+# ─── Models ─────────────────────────────────────────────────────────────
+# LLM/embedding config lives in llm_config.yaml — edit that file to
+# switch providers (OpenAI, Anthropic, Ollama, vLLM, Groq, etc.)
+
+# ─── Storage ────────────────────────────────────────────────────────────
+storage:
+  db_path: "storage/jobs.db"
+  profile_path: "storage/profile.json"
+
+# ─── Logging ────────────────────────────────────────────────────────────
+logging:
+  level: INFO
+  file: "logs/pipeline.log"

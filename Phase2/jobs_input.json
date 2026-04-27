@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Senior Data Scientist - GenAI & Risk Analytics",
+    "company": "Barclays",
+    "location": "Pune, India",
+    "description": "We are looking for a Senior Data Scientist to join our GenAI team in Pune. You will build RAG-based systems for AML compliance, develop risk models using XGBoost and LightGBM, and architect agentic workflows using LangGraph. Experience with FAISS, vector databases, and banking domain knowledge is a strong plus. The role involves end-to-end model development from data exploration to production deployment on AWS. You will work closely with compliance teams to automate alert triage and reduce false positives. 8+ years of experience in data science required.",
+    "skills_required": ["Python", "RAG", "XGBoost", "LangGraph", "AWS", "Risk Modeling"],
+    "skills_preferred": ["FAISS", "LightGBM", "AML", "Docker"],
+    "experience_min": 8,
+    "experience_max": 15,
+    "domain": "banking",
+    "url": "https://example.com/barclays-ds"
+  },
+  {
+    "title": "ML Engineer - NLP Platform",
+    "company": "Flipkart",
+    "location": "Bangalore, India",
+    "description": "Build and scale NLP models for product search and recommendation. Work with Transformers, BERT, and LLMs to improve search relevance. Deploy models on Kubernetes with CI/CD pipelines. Strong Python and SQL skills required. Experience with A/B testing and model monitoring in production. 5+ years experience.",
+    "skills_required": ["Python", "Transformers", "BERT", "Kubernetes", "SQL"],
+    "skills_preferred": ["LLMs", "A/B Testing", "MLOps", "Spark"],
+    "experience_min": 5,
+    "experience_max": 12,
+    "domain": "e-commerce",
+    "url": "https://example.com/flipkart-ml"
+  },
+  {
+    "title": "Data Scientist - Telecom Analytics",
+    "company": "Vodafone",
+    "location": "Pune, India",
+    "description": "Analyze network telemetry data to predict faults and optimize coverage. Build ML models for churn prediction and customer segmentation. Experience with time-series analysis, PySpark, and cloud platforms required. Telecom domain experience strongly preferred. Work with cross-functional teams to drive data-driven decisions. 6+ years experience.",
+    "skills_required": ["Python", "PySpark", "Time-Series", "ML", "SQL"],
+    "skills_preferred": ["Telecom", "AWS", "Churn Prediction", "Clustering"],
+    "experience_min": 6,
+    "experience_max": 12,
+    "domain": "telecommunications",
+    "url": "https://example.com/vodafone-ds"
+  },
+  {
+    "title": "Junior Data Analyst",
+    "company": "TCS",
+    "location": "Mumbai, India",
+    "description": "Create dashboards and reports using Power BI and Excel. Basic SQL queries for data extraction. Support senior analysts with ad-hoc analysis. 1-3 years experience. Freshers with strong analytical skills welcome.",
+    "skills_required": ["Excel", "Power BI", "SQL"],
+    "skills_preferred": ["Python", "Tableau"],
+    "experience_min": 1,
+    "experience_max": 3,
+    "domain": "consulting",
+    "url": "https://example.com/tcs-analyst"
+  },
+  {
+    "title": "Lead Data Scientist - Agentic AI Platform",
+    "company": "PhonePe",
+    "location": "Pune, India (Hybrid)",
+    "description": "Lead the development of an agentic AI platform for financial services. Design multi-agent systems using LangGraph for automated fraud detection and customer support workflows. Build RAG pipelines over internal knowledge bases using FAISS and Pinecone. Mentor a team of 4 data scientists. Own end-to-end delivery from architecture to production on AWS. Deep experience with LLMs, prompt engineering, and vector databases required. Banking or fintech domain experience is a must. 10+ years in data science with at least 3 years in leadership.",
+    "skills_required": ["Python", "LangGraph", "RAG", "FAISS", "LLMs", "AWS", "Prompt Engineering"],
+    "skills_preferred": ["Pinecone", "Multi-Agent Systems", "Fraud Detection", "Team Leadership"],
+    "experience_min": 10,
+    "experience_max": 18,
+    "domain": "fintech",
+    "url": "https://example.com/phonepe-lead"
+  }
+]

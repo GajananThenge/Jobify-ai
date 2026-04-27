@@ -1,0 +1,346 @@
+{
+  "name": "Gajanan Thenge",
+  "email": "gsthenge@gmail.com",
+  "phone": "+91 - 8087877729",
+  "location": "",
+  "linkedin": "LinkedIn",
+  "github": "",
+  "portfolio": "",
+  "total_experience_years": 10.0,
+  "current_role": "Senior Data Scientist (AVP – IC)",
+  "current_company": "CIMB AI Labs Private Limited",
+  "work_experience": [
+    {
+      "company": "CIMB AI Labs Private Limited",
+      "role": "Senior Data Scientist (AVP – IC)",
+      "duration": "Aug 2025 – Present",
+      "domain": "banking",
+      "location": "",
+      "highlights": [
+        "Architected an AWS-native, intent-aware adaptive RAG platform leveraging Amazon Bedrock and S3",
+        "Built evaluation framework (Top-1 Retrieval Accuracy, Answer Accuracy) improving grounded response precision from 0% to 100%"
+      ],
+      "technologies": [
+        "AWS",
+        "Amazon Bedrock",
+        "S3",
+        "PySpark",
+        "Python"
+      ]
+    },
+    {
+      "company": "T-Systems India Pvt. Ltd",
+      "role": "Senior Consultant (Data Science)",
+      "duration": "Mar 2022 – Jul 2025",
+      "domain": "telecommunications",
+      "location": "",
+      "highlights": [
+        "Built a production-grade, multi-agent analytics system using LangGraph",
+        "Drove a 15% increase in mesh device adoption"
+      ],
+      "technologies": [
+        "LangGraph",
+        "AWS Athena",
+        "AWS EC2",
+        "Python",
+        "SQL"
+      ]
+    },
+    {
+      "company": "CIMB Bank (via Apar Technologies)",
+      "role": "Senior Data Scientist",
+      "duration": "Aug 2019 – Mar 2022",
+      "domain": "banking",
+      "location": "",
+      "highlights": [
+        "Developed a Random Forest classifier for predicting customers likely to deposit funds",
+        "Built a credit card approval model with 62% F1 score"
+      ],
+      "technologies": [
+        "Python",
+        "Random Forest",
+        "ML models"
+      ]
+    },
+    {
+      "company": "Infosys Ltd.",
+      "role": "Senior System Engineer",
+      "duration": "Dec 2015 – Mar 2019",
+      "domain": "water resource management",
+      "location": "",
+      "highlights": [
+        "Built machine learning forecasting models for water demand",
+        "Automated batch ingestion pipelines for large-scale data"
+      ],
+      "technologies": [
+        "Python",
+        "Flask",
+        "ML models"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "M. Tech",
+      "institution": "Government College of Engineering Pune (COEP)",
+      "year": "",
+      "specialization": "Digital Systems"
+    },
+    {
+      "degree": "B.E",
+      "institution": "Babasaheb Naik COE",
+      "year": "",
+      "specialization": "Electronics and Telecommunication"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Machine Learning Engineer",
+      "issuer": "Google Cloud",
+      "year": ""
+    }
+  ],
+  "skills": [
+    {
+      "name": "Scikit-learn",
+      "category": "technical",
+      "proficiency": "advanced",
+      "years_used": null,
+      "context": "Machine Learning models"
+    },
+    {
+      "name": "XGBoost",
+      "category": "technical",
+      "proficiency": "advanced",
+      "years_used": null,
+      "context": "ML algorithms for classification and forecasting"
+    },
+    {
+      "name": "Transformers (BERT)",
+      "category": "technical",
+      "proficiency": "advanced",
+      "years_used": null,
+      "context": "Deep Learning NLP tasks"
+    },
+    {
+      "name": "Agentic AI",
+      "category": "domain",
+      "proficiency": "advanced",
+      "years_used": null,
+      "context": "Generative AI and multi-agent systems"
+    },
+    {
+      "name": "AWS",
+      "category": "tool",
+      "proficiency": "advanced",
+      "years_used": null,
+      "context": "Cloud deployment and services"
+    },
+    {
+      "name": "Python",
+      "category": "technical",
+      "proficiency": "expert",
+      "years_used": null,
+      "context": "Programming, modeling, automation"
+    },
+    {
+      "name": "SQL",
+      "category": "technical",
+      "proficiency": "advanced",
+      "years_used": null,
+      "context": "Data querying and analysis"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Intent-Aware Adaptive RAG Architecture",
+      "description": "Developed an AWS-native, intent-aware retrieval augmented generation platform for financial data querying.",
+      "technologies": [
+        "AWS",
+        "Amazon Bedrock",
+        "S3"
+      ],
+      "domain": "banking",
+      "impact": "Improved grounded response accuracy from 0% to 100%"
+    },
+    {
+      "name": "Repeated AML Alerts Prioritization Model",
+      "description": "Built a risk-decile model to prioritize AML alerts, reducing alert volume and ensuring compliance.",
+      "technologies": [
+        "ML",
+        "Risk modeling"
+      ],
+      "domain": "banking",
+      "impact": "Concentrated 90%+ of actual alerts in decile 1, maintained missed STR rate below 0.5%"
+    },
+    {
+      "name": "Multi-Agent Telemetry Analyzer",
+      "description": "Built a multi-agent system for telemetry data analysis and root-cause detection.",
+      "technologies": [
+        "LangGraph",
+        "AWS Athena",
+        "Python"
+      ],
+      "domain": "telecommunications",
+      "impact": "Improved investigation efficiency and operational recommendations"
+    },
+    {
+      "name": "2.4 GHz Band Coverage Optimization",
+      "description": "Analyzed Wi-Fi telemetry to identify coverage gaps and recommend interventions.",
+      "technologies": [
+        "Telemetry analysis",
+        "Data-driven recommendations"
+      ],
+      "domain": "telecommunications",
+      "impact": "Increased mesh device adoption by 15%, improved NPS"
+    },
+    {
+      "name": "Router Fault Prediction",
+      "description": "Deployed a fault prediction system for routers to reduce failures and escalations.",
+      "technologies": [
+        "XGBoost",
+        "Telemetry features"
+      ],
+      "domain": "telecommunications",
+      "impact": "22% reduction in annual L3 escalations"
+    }
+  ],
+  "keywords": {
+    "technical_skills": [
+      "Python",
+      "SQL",
+      "Hive",
+      "PySpark",
+      "Scikit-learn",
+      "XGBoost",
+      "Random Forest",
+      "Decision Trees",
+      "Linear Regression",
+      "Logistic Regression",
+      "Ensemble Methods",
+      "Bagging",
+      "Boosting",
+      "Imbalanced Learning",
+      "Time-Series",
+      "Clustering",
+      "PCA",
+      "Transformers",
+      "BERT",
+      "Attention Mechanisms",
+      "LSTMs",
+      "RNNs",
+      "Encoder-Decoder",
+      "Word Embeddings",
+      "NLP",
+      "Natural Language Processing",
+      "LLM",
+      "Large Language Model",
+      "Agentic AI",
+      "Multi-Agent LLM Systems",
+      "LangGraph",
+      "RAG",
+      "Prompt Engineering",
+      "Vector DB",
+      "FAISS",
+      "Pinecone",
+      "Chroma",
+      "LangChain",
+      "Hugging Face",
+      "OpenAI API",
+      "Amazon Bedrock",
+      "AWS",
+      "S3",
+      "EC2",
+      "ECS",
+      "Athena",
+      "GCP",
+      "BigQuery",
+      "Vertex AI",
+      "FastAPI",
+      "Model Monitoring",
+      "Git"
+    ],
+    "domain_keywords": [
+      "Risk Modeling",
+      "Fraud Detection",
+      "AML",
+      "Anti-Money Laundering",
+      "KYC",
+      "Know Your Customer",
+      "Credit Risk",
+      "Mortgage Rejection",
+      "Customer Segmentation",
+      "AUM",
+      "Asset Under Management",
+      "Financial Queries",
+      "Operational Risk",
+      "Telecommunications",
+      "Water Demand Forecasting",
+      "Water Resource Management"
+    ],
+    "methodologies": [
+      "Agile",
+      "CI/CD",
+      "Model Validation",
+      "A/B Testing",
+      "End-to-End Ownership",
+      "Data-Driven Decision Making",
+      "Tiered Orchestration"
+    ],
+    "soft_skills": [
+      "Stakeholder Management",
+      "Operational Efficiency",
+      "Problem Framing",
+      "Feature Engineering",
+      "Business Impact Measurement",
+      "Team Collaboration"
+    ],
+    "job_titles": [
+      "Senior Data Scientist",
+      "Data Scientist",
+      "ML Engineer",
+      "AI Engineer",
+      "Senior System Engineer",
+      "Research Scientist",
+      "Analytics Engineer"
+    ],
+    "certifications": [
+      "Google Cloud Professional Machine Learning Engineer"
+    ],
+    "tools_platforms": [
+      "AWS",
+      "GCP",
+      "BigQuery",
+      "S3",
+      "EC2",
+      "ECS",
+      "Athena",
+      "Vertex AI",
+      "FastAPI",
+      "Git",
+      "JIRA"
+    ]
+  },
+  "summary": {
+    "elevator_pitch": "10-year experienced Senior Data Scientist with domain expertise in banking and telecommunications. Skilled in AWS, ML modeling, and deep learning, with a strong focus on building scalable AI platforms and risk models. Brings proven leadership in deploying innovative solutions that enhance operational efficiency and accuracy.",
+    "professional_summary": "Gajanan Thenge is a senior data professional with a robust 10-year background spanning banking and telecom sectors. He excels in designing and implementing advanced machine learning models, cloud-native AI architectures, and multi-agent systems. His technical strengths include Python, XGBoost, Transformers, and AWS cloud services, enabling impactful solutions like intent-aware RAG platforms and AML alert prioritization. Gajanan combines technical depth with strategic thinking, consistently delivering projects that optimize processes and improve decision accuracy. He is now seeking senior roles where he can leverage his expertise to lead innovative AI initiatives in banking or telecom domains.",
+    "experience_narrative": "Gajanan began his career as a System Engineer, developing machine learning models for water resource management at Infosys. Over time, he transitioned into data science roles focused on banking and telecom, where he built predictive models and analytics systems that improved customer insights and operational efficiencies. At CIMB Bank, he developed key credit and deposit prediction models, while at T-Systems, he led the creation of multi-agent telemetry analytics that increased device adoption. Currently, as Senior Data Scientist at CIMB AI Labs, he architected an AWS-based RAG platform and improved response accuracy to 100%, showcasing his growth into a strategic AI leader.",
+    "strongest_selling_points": [
+      "Led the development of an intent-aware AWS-native RAG platform, boosting grounded response accuracy from 0% to 100%",
+      "Expertise in deploying scalable AI solutions using AWS, Bedrock, and multi-agent systems, with measurable operational impact",
+      "Deep domain knowledge in banking, demonstrated through AML alert prioritization and credit scoring models with high F1 scores",
+      "Proven leadership in designing innovative data architectures and models that directly improve compliance, efficiency, and customer experience",
+      "Strong proficiency in advanced ML algorithms, Transformers, and cloud deployment, with certifications like Google Cloud ML Engineer"
+    ]
+  },
+  "target_roles": [
+    "Data Scientist",
+    "Senior Data Scientist"
+  ],
+  "preferred_domains": [
+    "banking",
+    "telecommunications"
+  ],
+  "seniority_level": "senior",
+  "career_trajectory": "Data Scientist → Senior Data Scientist"
+}

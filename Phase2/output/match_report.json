@@ -1,0 +1,385 @@
+{
+  "candidate_name": "Gajanan Thenge",
+  "total_jobs_analyzed": 5,
+  "strong_apply": [
+    {
+      "job": {
+        "id": "8bd48f98cf1c",
+        "title": "Senior Data Scientist - GenAI & Risk Analytics",
+        "company": "Barclays",
+        "location": "Pune, India",
+        "description": "We are looking for a Senior Data Scientist to join our GenAI team in Pune. You will build RAG-based systems for AML compliance, develop risk models using XGBoost and LightGBM, and architect agentic workflows using LangGraph. Experience with FAISS, vector databases, and banking domain knowledge is a strong plus. The role involves end-to-end model development from data exploration to production deployment on AWS. You will work closely with compliance teams to automate alert triage and reduce false positives. 8+ years of experience in data science required.",
+        "skills_required": [
+          "Python",
+          "RAG",
+          "XGBoost",
+          "LangGraph",
+          "AWS",
+          "Risk Modeling"
+        ],
+        "skills_preferred": [
+          "FAISS",
+          "LightGBM",
+          "AML",
+          "Docker"
+        ],
+        "experience_min": 8.0,
+        "experience_max": 15.0,
+        "ctc_min_lpa": null,
+        "ctc_max_lpa": null,
+        "domain": "banking",
+        "source": "manual",
+        "url": "https://example.com/barclays-ds",
+        "posted_date": ""
+      },
+      "keyword_score": 0.91,
+      "semantic_score": 0.759,
+      "llm_score": 0.8,
+      "final_score": 0.821,
+      "keyword_details": {
+        "skill_overlap_score": 0.8,
+        "matched_skills": [
+          "aml",
+          "aws",
+          "faiss",
+          "langgraph",
+          "python",
+          "rag",
+          "risk modeling",
+          "xgboost"
+        ],
+        "missing_skills": [
+          "docker",
+          "lightgbm"
+        ],
+        "domain_score": 1.0,
+        "experience_score": 1.0,
+        "title_score": 1.0
+      },
+      "semantic_details": {
+        "project_jd_similarity": 0.785,
+        "skill_context_similarity": 0.697,
+        "overall_semantic_score": 0.759
+      },
+      "llm_details": {
+        "fit_score": 8.0,
+        "strengths": [
+          "Candidate has extensive experience with RAG architectures, AWS, and risk modeling, aligning well with JD requirements",
+          "Strong domain experience in banking and AML-related projects supports the role's focus on AML compliance and alert automation",
+          "Proven expertise in XGBoost and Python, matching core technical needs"
+        ],
+        "gaps": [
+          "JD requires 8+ years of experience; candidate has 10 years but seniority level is AVP, which may be slightly below the seniority level expected",
+          "Experience with LightGBM and Docker is not mentioned, both are preferred skills",
+          "Experience with FAISS and vector databases is indicated but not explicitly detailed in projects"
+        ],
+        "recommendation": "strong_apply",
+        "reasoning": "Gajanan's extensive background in risk analytics, RAG systems, and AWS aligns closely with the role's core technical and domain requirements. While there are minor gaps in experience with some preferred tools and seniority level, his strong skill set and relevant project experience make him a strong candidate for the position."
+      },
+      "verdict": "strong_apply"
+    }
+  ],
+  "apply": [
+    {
+      "job": {
+        "id": "ccc266602a92",
+        "title": "Lead Data Scientist - Agentic AI Platform",
+        "company": "PhonePe",
+        "location": "Pune, India (Hybrid)",
+        "description": "Lead the development of an agentic AI platform for financial services. Design multi-agent systems using LangGraph for automated fraud detection and customer support workflows. Build RAG pipelines over internal knowledge bases using FAISS and Pinecone. Mentor a team of 4 data scientists. Own end-to-end delivery from architecture to production on AWS. Deep experience with LLMs, prompt engineering, and vector databases required. Banking or fintech domain experience is a must. 10+ years in data science with at least 3 years in leadership.",
+        "skills_required": [
+          "Python",
+          "LangGraph",
+          "RAG",
+          "FAISS",
+          "LLMs",
+          "AWS",
+          "Prompt Engineering"
+        ],
+        "skills_preferred": [
+          "Pinecone",
+          "Multi-Agent Systems",
+          "Fraud Detection",
+          "Team Leadership"
+        ],
+        "experience_min": 10.0,
+        "experience_max": 18.0,
+        "ctc_min_lpa": null,
+        "ctc_max_lpa": null,
+        "domain": "fintech",
+        "source": "manual",
+        "url": "https://example.com/phonepe-lead",
+        "posted_date": ""
+      },
+      "keyword_score": 0.959,
+      "semantic_score": 0.772,
+      "llm_score": 0.8,
+      "final_score": 0.839,
+      "keyword_details": {
+        "skill_overlap_score": 0.9090909090909091,
+        "matched_skills": [
+          "agentic ai",
+          "aws",
+          "faiss",
+          "fraud detection",
+          "langgraph",
+          "llm",
+          "pinecone",
+          "prompt engineering",
+          "python",
+          "rag"
+        ],
+        "missing_skills": [
+          "llms",
+          "multi-agent systems",
+          "team leadership"
+        ],
+        "domain_score": 1.0,
+        "experience_score": 1.0,
+        "title_score": 1.0
+      },
+      "semantic_details": {
+        "project_jd_similarity": 0.801,
+        "skill_context_similarity": 0.704,
+        "overall_semantic_score": 0.772
+      },
+      "llm_details": {
+        "fit_score": 8.0,
+        "strengths": [
+          "Extensive AWS experience and recent RAG architecture development align with the core requirements",
+          "Strong domain expertise in banking and risk modeling matches the fintech focus of the JD",
+          "Deep Python and ML skills support end-to-end development and deployment expectations"
+        ],
+        "gaps": [
+          "Candidate lacks explicit experience with LangGraph, FAISS, and Pinecone, which are key to the role",
+          "No mention of multi-agent systems or leadership experience, which are preferred but not strictly required",
+          "LLMs experience is implied but not explicitly detailed, important for the role"
+        ],
+        "recommendation": "apply",
+        "reasoning": "Gajanan's solid background in RAG, AWS, and banking-related AI projects makes him a strong candidate. While he lacks direct experience with some specific tools like LangGraph and Pinecone, his overall skills and recent relevant projects suggest he could quickly adapt, making him a good fit for the Lead Data Scientist position."
+      },
+      "verdict": "apply"
+    },
+    {
+      "job": {
+        "id": "6220126accf4",
+        "title": "Data Scientist - Telecom Analytics",
+        "company": "Vodafone",
+        "location": "Pune, India",
+        "description": "Analyze network telemetry data to predict faults and optimize coverage. Build ML models for churn prediction and customer segmentation. Experience with time-series analysis, PySpark, and cloud platforms required. Telecom domain experience strongly preferred. Work with cross-functional teams to drive data-driven decisions. 6+ years experience.",
+        "skills_required": [
+          "Python",
+          "PySpark",
+          "Time-Series",
+          "ML",
+          "SQL"
+        ],
+        "skills_preferred": [
+          "Telecom",
+          "AWS",
+          "Churn Prediction",
+          "Clustering"
+        ],
+        "experience_min": 6.0,
+        "experience_max": 12.0,
+        "ctc_min_lpa": null,
+        "ctc_max_lpa": null,
+        "domain": "telecommunications",
+        "source": "manual",
+        "url": "https://example.com/vodafone-ds",
+        "posted_date": ""
+      },
+      "keyword_score": 0.95,
+      "semantic_score": 0.729,
+      "llm_score": 0.7,
+      "final_score": 0.784,
+      "keyword_details": {
+        "skill_overlap_score": 0.8888888888888888,
+        "matched_skills": [
+          "aws",
+          "clustering",
+          "customer segmentation",
+          "pyspark",
+          "python",
+          "rag",
+          "sql",
+          "time-series"
+        ],
+        "missing_skills": [
+          "churn prediction",
+          "ml",
+          "telecom"
+        ],
+        "domain_score": 1.0,
+        "experience_score": 1.0,
+        "title_score": 1.0
+      },
+      "semantic_details": {
+        "project_jd_similarity": 0.755,
+        "skill_context_similarity": 0.667,
+        "overall_semantic_score": 0.729
+      },
+      "llm_details": {
+        "fit_score": 7.0,
+        "strengths": [
+          "Strong technical skills in Python, SQL, AWS, and ML with recent projects demonstrating RAG architecture and telemetry analysis",
+          "Domain experience in banking and telecom-related data projects aligns with telecom analytics focus"
+        ],
+        "gaps": [
+          "Lacks direct experience with PySpark and time-series analysis, which are explicitly required",
+          "No mention of churn prediction or clustering experience, which are preferred skills",
+          "Candidate has 10+ years experience but the role prefers 6+ years, which is not a significant gap but worth noting"
+        ],
+        "recommendation": "apply",
+        "reasoning": "Gajanan demonstrates strong technical expertise and relevant domain experience, particularly in telemetry and ML models. However, the absence of explicit PySpark, time-series, and churn prediction experience slightly limits the fit, but overall, his skills align well with the core requirements for the telecom data science role."
+      },
+      "verdict": "apply"
+    },
+    {
+      "job": {
+        "id": "d3712138884b",
+        "title": "ML Engineer - NLP Platform",
+        "company": "Flipkart",
+        "location": "Bangalore, India",
+        "description": "Build and scale NLP models for product search and recommendation. Work with Transformers, BERT, and LLMs to improve search relevance. Deploy models on Kubernetes with CI/CD pipelines. Strong Python and SQL skills required. Experience with A/B testing and model monitoring in production. 5+ years experience.",
+        "skills_required": [
+          "Python",
+          "Transformers",
+          "BERT",
+          "Kubernetes",
+          "SQL"
+        ],
+        "skills_preferred": [
+          "LLMs",
+          "A/B Testing",
+          "MLOps",
+          "Spark"
+        ],
+        "experience_min": 5.0,
+        "experience_max": 12.0,
+        "ctc_min_lpa": null,
+        "ctc_max_lpa": null,
+        "domain": "e-commerce",
+        "source": "manual",
+        "url": "https://example.com/flipkart-ml",
+        "posted_date": ""
+      },
+      "keyword_score": 0.8,
+      "semantic_score": 0.71,
+      "llm_score": 0.7,
+      "final_score": 0.733,
+      "keyword_details": {
+        "skill_overlap_score": 1.0,
+        "matched_skills": [
+          "a/b testing",
+          "bert",
+          "ci/cd",
+          "llm",
+          "model monitoring",
+          "nlp",
+          "python",
+          "sql",
+          "transformers"
+        ],
+        "missing_skills": [
+          "kubernetes",
+          "llms",
+          "mlops",
+          "spark"
+        ],
+        "domain_score": 0.0,
+        "experience_score": 1.0,
+        "title_score": 1.0
+      },
+      "semantic_details": {
+        "project_jd_similarity": 0.703,
+        "skill_context_similarity": 0.725,
+        "overall_semantic_score": 0.71
+      },
+      "llm_details": {
+        "fit_score": 7.0,
+        "strengths": [
+          "Strong technical skills in Python, Transformers, BERT, SQL, and MLOps concepts (model monitoring, CI/CD) relevant to NLP.",
+          "Extensive experience with deploying AI models in cloud environments (AWS), which aligns with scalable deployment needs."
+        ],
+        "gaps": [
+          "Lacks explicit Kubernetes experience, which is a key requirement for deployment and scaling.",
+          "Experience with LLMs is not specified beyond Transformers and BERT; no mention of recent LLMs like GPT or similar.",
+          "Limited mention of MLOps tools and practices beyond CI/CD and monitoring; no explicit Spark experience.",
+          "While the candidate has 10 years of experience, the JD prefers 5+ years, so seniority matches but may be slightly overqualified."
+        ],
+        "recommendation": "apply",
+        "reasoning": "Gajanan has a strong background in NLP, Transformers, BERT, and deploying ML models on cloud platforms like AWS, which aligns well with the core technical requirements. However, the absence of Kubernetes and explicit LLM experience constitutes notable gaps. Despite these, his overall expertise makes him a good candidate for the role."
+      },
+      "verdict": "apply"
+    }
+  ],
+  "maybe": [],
+  "skip": [
+    {
+      "job": {
+        "id": "8158866f214f",
+        "title": "Junior Data Analyst",
+        "company": "TCS",
+        "location": "Mumbai, India",
+        "description": "Create dashboards and reports using Power BI and Excel. Basic SQL queries for data extraction. Support senior analysts with ad-hoc analysis. 1-3 years experience. Freshers with strong analytical skills welcome.",
+        "skills_required": [
+          "Excel",
+          "Power BI",
+          "SQL"
+        ],
+        "skills_preferred": [
+          "Python",
+          "Tableau"
+        ],
+        "experience_min": 1.0,
+        "experience_max": 3.0,
+        "ctc_min_lpa": null,
+        "ctc_max_lpa": null,
+        "domain": "consulting",
+        "source": "manual",
+        "url": "https://example.com/tcs-analyst",
+        "posted_date": ""
+      },
+      "keyword_score": 0.325,
+      "semantic_score": 0.683,
+      "llm_score": 0.2,
+      "final_score": 0.382,
+      "keyword_details": {
+        "skill_overlap_score": 0.4,
+        "matched_skills": [
+          "python",
+          "sql"
+        ],
+        "missing_skills": [
+          "excel",
+          "power bi",
+          "tableau"
+        ],
+        "domain_score": 0.0,
+        "experience_score": 0.3,
+        "title_score": 0.5
+      },
+      "semantic_details": {
+        "project_jd_similarity": 0.693,
+        "skill_context_similarity": 0.662,
+        "overall_semantic_score": 0.683
+      },
+      "llm_details": {
+        "fit_score": 2.0,
+        "strengths": [
+          "Candidate has strong Python and SQL skills, which align with some of the preferred skills",
+          "Extensive experience in data analysis, modeling, and project execution demonstrates strong analytical capability"
+        ],
+        "gaps": [
+          "The job requires basic skills in Excel and Power BI, which are not mentioned in the candidate's profile",
+          "Experience level (1-3 years) and role (Junior Data Analyst) significantly mismatch with candidate's 10-year seniority and senior data scientist position",
+          "Preferred skills like Tableau and creating dashboards are not demonstrated in the candidate's recent projects"
+        ],
+        "recommendation": "skip",
+        "reasoning": "While the candidate has excellent technical expertise and domain experience, the seniority level and specific skill requirements for this junior role do not align well; the candidate's profile suggests overqualification and a mismatch in role expectations."
+      },
+      "verdict": "skip"
+    }
+  ]
+}
